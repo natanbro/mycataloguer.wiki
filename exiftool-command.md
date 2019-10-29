@@ -1,0 +1,1 @@
+exiftool -a -u -g1 -j -ee -api RequestAll=3 <img_filename>
